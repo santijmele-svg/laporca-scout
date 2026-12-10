@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-09T00:04:53Z",
+  "actualizado": "2026-12-10T03:32:30Z",
   "total": 28,
   "umbral_interes": 40,
   "stats": {
     "nuevas": 0,
     "actualizadas": 0,
     "sin_cambios": 6,
-    "descartadas_filtro": 53,
+    "descartadas_filtro": 51,
     "nueva": 0,
     "actualizada": 0
   },
@@ -199,7 +199,7 @@
         "estacionamiento"
       ],
       "primera_vez_visto": "2026-10-28T18:52:19",
-      "ultima_vez_visto": "2026-12-09T00:02:59",
+      "ultima_vez_visto": "2026-12-10T03:30:38",
       "estado": "activa",
       "descartada": 0,
       "notas": null
@@ -220,7 +220,7 @@
       "score": 0,
       "criterios_match": [],
       "primera_vez_visto": "2026-09-17T17:12:57",
-      "ultima_vez_visto": "2026-12-08T23:53:32",
+      "ultima_vez_visto": "2026-12-10T03:21:34",
       "estado": "activa",
       "descartada": 0,
       "notas": null
@@ -241,7 +241,7 @@
       "score": 0,
       "criterios_match": [],
       "primera_vez_visto": "2026-07-23T14:36:03",
-      "ultima_vez_visto": "2026-12-08T23:36:59",
+      "ultima_vez_visto": "2026-12-10T03:06:25",
       "estado": "activa",
       "descartada": 0,
       "notas": null
@@ -262,7 +262,7 @@
       "score": 0,
       "criterios_match": [],
       "primera_vez_visto": "2026-08-03T15:19:17",
-      "ultima_vez_visto": "2026-12-08T23:36:59",
+      "ultima_vez_visto": "2026-12-10T03:06:25",
       "estado": "activa",
       "descartada": 0,
       "notas": null
@@ -283,7 +283,7 @@
       "score": 0,
       "criterios_match": [],
       "primera_vez_visto": "2026-09-23T17:03:59",
-      "ultima_vez_visto": "2026-12-08T23:36:59",
+      "ultima_vez_visto": "2026-12-10T03:06:25",
       "estado": "activa",
       "descartada": 0,
       "notas": null
@@ -304,7 +304,7 @@
       "score": 0,
       "criterios_match": [],
       "primera_vez_visto": "2026-10-26T18:49:30",
-      "ultima_vez_visto": "2026-12-08T23:36:59",
+      "ultima_vez_visto": "2026-12-10T03:06:25",
       "estado": "activa",
       "descartada": 0,
       "notas": null
